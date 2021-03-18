@@ -29,4 +29,6 @@ https://drive.google.com/file/d/1Oguuyvawb4B-jI9Uhy1HzSySt9sjP-0p/view?usp=shari
 
 #### Link para o vídeo explicativo: ####
 
+https://youtu.be/HXtEE2DqFeo
+
 
