@@ -13,3 +13,7 @@
 
 * Desde pequeno, meu pai foi me inserindo ao mundo da tecnologia e aos poucos fui criando grande interesse e admiração tanto pelo trabalho, como pelas pessoas que atuam na área. Agora mais velho, vendo todos estes exemplos, decidi que gostaria de trabalhar na área e fazer parte dessas inovações e avanços tão influentes e importantes na nossa sociedade, assim, iniciando a graduação em Sistemas de Informações, onde serei capaz de receber diversos conhecimentos dentro do setor. Sou bem aberto a novas ideias e tenho um bom relacionamento em equipe, sempre me empenhando para manter o ambiente mais ameno.
 
+_________________________________________________________________________________________________________________________________________________________
+
+
+
