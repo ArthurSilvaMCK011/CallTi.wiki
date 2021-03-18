@@ -19,6 +19,8 @@ ________________________________________________________________________________
 
 #### Link para o diagrama: ####
 
+*NECESSÁRIO LOGIN PARA VISUALIZAÇÃO*
+
 https://lucid.app/lucidchart/invitations/accept/b7754b4d-fb19-4c17-8efe-64ded386f3e3
 
 
