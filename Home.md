@@ -27,7 +27,7 @@ https://lucid.app/lucidchart/invitations/accept/b7754b4d-fb19-4c17-8efe-64ded386
 
 https://drive.google.com/file/d/1Oguuyvawb4B-jI9Uhy1HzSySt9sjP-0p/view?usp=sharing
 
-![](blob:https://web.whatsapp.com/dc793811-c8ef-486c-b297-f95ba0d3c41f)
+![](https://uploaddeimagens.com.br/images/003/145/730/full/diagrama_sequencial_%281%29.jpg?1616506049)
 
 #### Link para o vídeo explicativo: ####
 
