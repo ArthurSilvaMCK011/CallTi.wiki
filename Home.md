@@ -27,6 +27,8 @@ https://lucid.app/lucidchart/invitations/accept/b7754b4d-fb19-4c17-8efe-64ded386
 
 https://drive.google.com/file/d/1Oguuyvawb4B-jI9Uhy1HzSySt9sjP-0p/view?usp=sharing
 
+![](https://web.whatsapp.com/)
+
 #### Link para o vídeo explicativo: ####
 
 https://youtu.be/HXtEE2DqFeo
