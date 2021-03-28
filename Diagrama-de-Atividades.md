@@ -1,0 +1,1 @@
+![](https://uploaddeimagens.com.br/images/003/145/730/full/diagrama_sequencial_%281%29.jpg?1616506049)
