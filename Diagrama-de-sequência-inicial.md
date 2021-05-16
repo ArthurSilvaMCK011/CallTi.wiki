@@ -10,9 +10,7 @@ https://lucid.app/lucidchart/invitations/accept/inv_75af0430-9466-477b-9624-c5b6
 *Diagrama da Empresa:*
 https://lucid.app/lucidchart/invitations/accept/inv_6f6ad1e3-1e60-4171-af31-d176ae8882c3
 
-
-
-
+*
 
 *CASO NÃO QUEIRA REALIZAR LOG-IN, IMAGENS DO DIAGRAMA:*
 
