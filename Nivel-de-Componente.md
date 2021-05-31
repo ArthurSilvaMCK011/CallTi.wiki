@@ -4,4 +4,4 @@
 ***
 
 ## Diagrama de componentes ##
-![image](https://user-images.githubusercontent.com/64604413/120230416-9b4c9d00-c225-11eb-8476-6b2ced1058f0.png)
+![image](https://user-images.githubusercontent.com/64604413/120230456-b61f1180-c225-11eb-8ec5-675c8ec6cf10.png)
