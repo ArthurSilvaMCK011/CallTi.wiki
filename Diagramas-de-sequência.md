@@ -4,12 +4,12 @@
 
 #### Cadastrar perfil ####
 ![image](https://user-images.githubusercontent.com/64604413/120209061-9b887080-c204-11eb-93b0-c26a9fd25bb3.png)
-### Aplicar para vaga ###
+#### Aplicar para vaga ####
 ![image](https://user-images.githubusercontent.com/64604413/120209139-afcc6d80-c204-11eb-8cdd-c99bf180cc62.png)
 ![image](https://user-images.githubusercontent.com/64604413/120205858-d4bee180-c200-11eb-8261-17275148961c.png)
 
 ***
-#### callTI ####
+### callTI ###
 ![image](https://user-images.githubusercontent.com/64604413/120205564-78f45880-c200-11eb-8a5a-6fcec90fa445.png)
 ![image](https://user-images.githubusercontent.com/64604413/120209303-e4402980-c204-11eb-8a71-c04ade811ab4.png)
 
