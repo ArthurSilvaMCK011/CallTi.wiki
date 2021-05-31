@@ -10,5 +10,5 @@ https://lucid.app/lucidchart/invitations/accept/inv_007ef7fd-e33c-4606-ad3f-f4f1
 
 *CASO NÃO QUEIRA REALIZAR LOG-IN, IMAGEM DO MODELO:*
 
-![image](https://user-images.githubusercontent.com/64604413/120121843-18bbd300-c17c-11eb-9cf0-a8ba1e9e0031.png)
+![image](https://user-images.githubusercontent.com/64604413/120202115-932c3780-c1fc-11eb-9a83-da824c5925e8.png)
 
