@@ -1,4 +1,4 @@
-### Diagramas de Sequencias (GRASP) ###
+### Diagramas de Sequencia (GRASP) ###
 
 ### Cliente ###
 
